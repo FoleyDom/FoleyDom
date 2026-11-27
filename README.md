@@ -22,6 +22,10 @@ I build web products end to end — typed PHP/Laravel and Go APIs, React/Next.js
 
 **[Cashtrakd](https://cashtrakd.com/) — Continuous Budget App** Personal budgeting app built on Laravel and Next.js; containerizing with Docker for Kubernetes deployment (in progress). `PHP 8.4` `Laravel 13` `Next.js` `PostgreSQL` `Docker` `Kubernetes`
 
+## ✍️ Personal Writings
+
+[Single Dad Soliloquies](https://singledadsoliloquies.domfoley.com) — Personal Short essays on raising two very different kids as a single dad, plus whatever else comes up once the house is quiet. Two-minute reads, posted when there's something to say. Latest: Debugging in Production, on parenting a system that shipped with no documentation. `Next.js`
+
 ## 🧰 Tech Stack
 
 **Languages** — PHP · JavaScript · TypeScript · Go
